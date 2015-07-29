@@ -17,3 +17,11 @@ Welcome to the docs wiki!
 * /user/:id
 * /user/:id/sets
 * /user/:id/awards
+
+
+## Awards 
+
+The following endpoints are supplementary for faster lookup if an achevement is awarded
+
+* /award/:achievement/user/:id
+* /award/:achievement/email/:email
