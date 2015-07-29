@@ -1,21 +1,19 @@
 Welcome to the docs wiki!
-<h3>Endpoints</h3>
-		<p>Achievements</p>
-		<ul>
-			<li>/achievement/:id</li>
-			<li>/achievement/:id/awards</li>
-		</ul>
 
-		<p>Sets</p>
-		<ul>
-			<li>/set/:id</li>
-			<li>/set/:id/achievements</li>
-		</ul>
+# Endpoints
 
-		<p>Users</p>
-		<ul>
-			<li>/user/:id</li>
-			<li>/user/:id/sets</li>
-			<li>/user/:id/awards</li>
-		</ul>
+## Achievements
 
+* /achievement/:id
+* /achievement/:id/awards
+
+## Sets
+
+* /set/:id
+* /set/:id/achievements
+
+## Users
+
+* /user/:id
+* /user/:id/sets
+* /user/:id/awards
