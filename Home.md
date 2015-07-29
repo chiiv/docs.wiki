@@ -11,6 +11,7 @@ Welcome to the docs wiki!
 
 * /set/:id
 * /set/:id/achievements
+* /set/:id/awards
 
 ## Users
 
